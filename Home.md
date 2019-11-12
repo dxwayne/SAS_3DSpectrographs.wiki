@@ -1,4 +1,5 @@
 # Videos
+[Video Zoom meeting 5 Nov 2019](https://youtu.be/AiOVib2mbbA)
 
 [Video Zoom meeting 16 July 2019](https://youtu.be/CgA9mfMceao)
 
@@ -9,6 +10,7 @@
 [Video Zoom meeting 29 April 2019](https://youtu.be/zKr96IhlsWM)
 
 [Video Zoom meeting  4 April 2019](https://youtu.be/jR5AYMdCVtA)
+
 
 # Resources
 
