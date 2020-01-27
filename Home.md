@@ -23,4 +23,6 @@
 
 [Opto4u Optomechanics  Mirrors Cubes etc.](http://opto4u.com/)
 
+[Simplify3D Table of Material's Property](https://www.simplify3d.com/support/materials-guide/properties-table/?)
+
 # Software
