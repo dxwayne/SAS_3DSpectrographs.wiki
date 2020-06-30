@@ -31,4 +31,8 @@
 
 [Simplify3D Table of Material's Property](https://www.simplify3d.com/support/materials-guide/properties-table/?)
 
+[FotOIox Lens Mount Adapter Chart (PDF)](https://cdn.shopify.com/s/files/1/1415/1308/files/FDX-Adptr-Chrt-2019.pdf)
+
+[Film Centre Flange Distance (PDF)](https://cameramarket.eu/data/pdf/cameramarket_Lens%20mounts%20and%20flange%20focal%20distances.pdf)
+
 # Software
