@@ -35,4 +35,10 @@
 
 [Film Centre Flange Distance (PDF)](https://cameramarket.eu/data/pdf/cameramarket_Lens%20mounts%20and%20flange%20focal%20distances.pdf)
 
+[Schott "Optical Glass Pocket Catalog" (2020)](https://www.schott.com/d/advanced_optics/c36214d9-13c4-468c-bf40-8d438b89f532/1.30/schott-optical-glass-pocket-catalog-jan-2020-row.pdf)
+
+["Club of Amateurs in Optical Spectroscopy" Jesús Rodríguez, Carlos Guirao, Gerardo Ávila and Vadim Burwitz.](http://www.eso.org/~cguirao/caos/)
+
+
+
 # Software
