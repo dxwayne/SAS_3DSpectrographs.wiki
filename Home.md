@@ -27,6 +27,8 @@
 
 # Resources
 
+[Ovio Slit](https://en.ovio-optics.com/jetons-fentes-radiales-pr-193206.html)
+
 [Opto4u Optomechanics  Mirrors Cubes etc.](http://opto4u.com/)
 
 [Simplify3D Table of Material's Property](https://www.simplify3d.com/support/materials-guide/properties-table/?)
