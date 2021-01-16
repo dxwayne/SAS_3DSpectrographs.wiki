@@ -1,4 +1,8 @@
-# Videos
+# Tutorials and Guides
+
+[Tutorials](https://github.com/dxwayne/SAS_3DSpectrographs/wiki/Printing-Tutorials-and-Guides)
+
+# Meeting Videos
 
 [Video Zoom Meeting 12 May 2020](https://youtu.be/2oBZYNUuovw)
 
